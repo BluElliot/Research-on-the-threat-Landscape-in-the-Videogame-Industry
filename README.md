@@ -19,4 +19,4 @@ It combines my experience as a journalist in research and analysis with a deep d
 - Advanced authentication (MFA)
 
 Practical implementation: 
-A Proof-of-concept using Microsoft Active Directory for secure, centralized management
+A Proof-of-concept using Microsoft Active Directory for secure, centralized management.
